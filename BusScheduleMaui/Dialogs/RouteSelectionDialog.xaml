@@ -3,21 +3,19 @@
     x:Class="BusSchedule.Dialogs.RouteSelectionDialog"
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:BusSchedule.Dialogs.ViewModels"
     xmlns:mct="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
     xmlns:system="clr-namespace:System;assembly=mscorlib"
-    xmlns:local="clr-namespace:BusSchedule.Dialogs.ViewModels"
-    x:TypeArguments="system:Int32"
+    Padding="0"
     x:DataType="local:RouteSelectionViewModel"
-    WidthRequest="350"
-    HeightRequest="180"
-    Padding="0">
+    x:TypeArguments="system:Int32">
     <Grid
         Margin="32,2"
+        Padding="8,16"
+        BackgroundColor="White"
         HorizontalOptions="FillAndExpand"
-        RowDefinitions="*,*,*"
-        Padding="0,16"
-        RowSpacing="8"
-        BackgroundColor="White">
+        RowDefinitions="*,36,36"
+        RowSpacing="8">
         <Label
             FontSize="Large"
             Text="Wybierz kierunek:"

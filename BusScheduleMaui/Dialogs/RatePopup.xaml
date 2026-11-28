@@ -3,9 +3,7 @@
     x:Class="BusSchedule.Dialogs.RatePopup"
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-    xmlns:mct="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
-    WidthRequest="360"
-    HeightRequest="250">
+    xmlns:mct="http://schemas.microsoft.com/dotnet/2022/maui/toolkit">
 
     <VerticalStackLayout
         Margin="8"
